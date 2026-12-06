@@ -130,7 +130,7 @@ services:
   # Nothing leaves the machine. Resend is only used when EMAIL_PROVIDER=resend.
   # ---------------------------------------------------------------------------
   mail:
-    image: axllent/mailpit:v1.34.0
+    image: axllent/mailpit:v1.34.1
     environment:
       MP_DATABASE: /data/mailpit.db
       MP_MAX_MESSAGES: "1000"
